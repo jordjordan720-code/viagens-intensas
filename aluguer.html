@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aluguer de Viaturas — Viagens Intensas</title>
+  <meta name="description" content="Sete viaturas, frota própria, entrega em Lisboa, Porto e Faro.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='28'%3E☀️%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="paginas.css?v=4">
+</head>
+<body>
+
+  <header class="site-header" id="header">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">VI</span>
+      <span>Viagens Intensas</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="catalogo.html?cat=Pacotes ao melhor preço">Pacotes</a>
+      <a href="catalogo.html?cat=Praias mais desejadas">Praias</a>
+      <a href="cruzeiros.html">Cruzeiros</a>
+      <a href="circuitos.html">Circuitos</a>
+      <a href="aluguer.html" class="active">Aluguer</a>
+      <a href="contactos.html">Contactos</a>
+    </nav>
+    <a href="tel:+351210000000" class="header-phone">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      <span>210 000 000</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=2400&q=80" alt=""></div>
+    <div class="page-hero-content">
+      <nav class="breadcrumb light">
+        <a href="index.html">Início</a><span class="sep">›</span><span>Aluguer</span>
+      </nav>
+      <h1>Aluguer de viaturas</h1>
+      <p class="page-lead">Sete viaturas, manutenção interna, entrega no aeroporto de Lisboa, Porto ou Faro. Sem custos escondidos.</p>
+    </div>
+  </section>
+
+  <section class="page-block alt">
+    <div class="aluguer-form-wrap">
+      <h2>Reservar viatura</h2>
+      <p>Escolha as datas, o ponto de levantamento e o tipo de viatura. Confirmamos disponibilidade em minutos.</p>
+
+      <form id="alugForm" onsubmit="event.preventDefault(); alugSubmit(this);" class="page-form">
+        <div class="form-row three">
+          <label>
+            <span>Levantamento</span>
+            <select name="levantamento">
+              <option>Aeroporto Lisboa</option>
+              <option>Aeroporto Porto</option>
+              <option>Aeroporto Faro</option>
+              <option>Loja Lisboa</option>
+              <option>Loja Porto</option>
+            </select>
+          </label>
+          <label>
+            <span>Devolução</span>
+            <select name="devolucao">
+              <option selected>Mesmo local</option>
+              <option>Aeroporto Lisboa</option>
+              <option>Aeroporto Porto</option>
+              <option>Aeroporto Faro</option>
+            </select>
+          </label>
+          <label>
+            <span>Categoria</span>
+            <select name="categoria">
+              <option>Citadino — Fiat 500 (€25/dia)</option>
+              <option>Económico — Renault Clio (€32/dia)</option>
+              <option selected>Compacto — VW Golf (€45/dia)</option>
+              <option>Premium — Mercedes A (€68/dia)</option>
+              <option>Executivo — BMW Série 3 (€89/dia)</option>
+              <option>SUV — Audi Q5 (€110/dia)</option>
+              <option>Familiar — Mercedes V (€145/dia)</option>
+            </select>
+          </label>
+        </div>
+        <div class="form-row three">
+          <label>
+            <span>Data levantamento</span>
+            <input type="date" name="dataIni" required>
+          </label>
+          <label>
+            <span>Hora</span>
+            <input type="time" name="horaIni" value="10:00">
+          </label>
+          <label>
+            <span>Data devolução</span>
+            <input type="date" name="dataFim" required>
+          </label>
+        </div>
+        <div class="form-row">
+          <label>
+            <span>Nome *</span>
+            <input type="text" name="nome" required>
+          </label>
+          <label>
+            <span>Email *</span>
+            <input type="email" name="email" required>
+          </label>
+        </div>
+        <label>
+          <span>Telefone</span>
+          <input type="tel" name="tel" placeholder="+351 9XX XXX XXX">
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" name="rgpd" required>
+          <span>Aceito a Política de Privacidade. *</span>
+        </label>
+        <button type="submit" class="btn-primary">
+          Verificar disponibilidade
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </form>
+
+      <div class="form-success" id="alugSuccess" hidden>
+        <div class="form-success-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 13 10 18 19 8"/></svg>
+        </div>
+        <h3>Reserva pré-confirmada</h3>
+        <p>Obrigado, <span id="aSuccessName"></span>. A viatura está pré-reservada.<br>Recebe a confirmação final em até 30 minutos para <span id="aSuccessEmail"></span>.</p>
+        <a href="index.html" class="btn-primary">Voltar ao início</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-block">
+    <div class="page-grid">
+      <div class="section-head" style="text-align:center; margin-bottom:2.5rem">
+        <h2>A nossa frota</h2>
+        <p class="lead">Manutenção interna, lavagem após cada aluguer e seguro contra todos os riscos incluído.</p>
+      </div>
+
+      <div class="aluguer-frota">
+
+        <article class="car-card">
+          <div class="car-class">Citadino</div>
+          <h3 class="car-name">Fiat 500</h3>
+          <div class="silhouette">
+            <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M30 55 L40 35 Q50 25 70 25 L120 25 Q140 25 150 35 L165 55"/><path d="M20 55 L180 55"/><circle cx="55" cy="58" r="9" fill="currentColor"/><circle cx="145" cy="58" r="9" fill="currentColor"/></svg>
+          </div>
+          <div class="car-specs"><span>2 lug.</span><span>1 mala</span><span>Manual</span></div>
+          <div class="car-price-row"><div class="car-price">€25 <span class="per">/dia</span></div><span class="car-cta">Reservar →</span></div>
+        </article>
+
+        <article class="car-card">
+          <div class="car-class">Económico</div>
+          <h3 class="car-name">Renault Clio</h3>
+          <div class="silhouette">
+            <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M25 55 L40 30 Q55 20 80 20 L130 20 Q150 20 160 35 L170 55"/><path d="M15 55 L185 55"/><circle cx="55" cy="58" r="9" fill="currentColor"/><circle cx="150" cy="58" r="9" fill="currentColor"/></svg>
+          </div>
+          <div class="car-specs"><span>4 lug.</span><span>2 malas</span><span>Manual</span></div>
+          <div class="car-price-row"><div class="car-price">€32 <span class="per">/dia</span></div><span class="car-cta">Reservar →</span></div>
+        </article>
+
+        <article class="car-card">
+          <div class="car-class">Compacto</div>
+          <h3 class="car-name">VW Golf</h3>
+          <div class="silhouette">
+            <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 55 L38 28 Q52 18 80 18 L135 18 Q155 18 165 33 L175 55"/><path d="M12 55 L188 55"/><circle cx="55" cy="58" r="10" fill="currentColor"/><circle cx="150" cy="58" r="10" fill="currentColor"/></svg>
+          </div>
+          <div class="car-specs"><span>5 lug.</span><span>3 malas</span><span>Auto</span></div>
+          <div class="car-price-row"><div class="car-price">€45 <span class="per">/dia</span></div><span class="car-cta">Reservar →</span></div>
+        </article>
+
+        <article class="car-card">
+          <div class="car-class">Premium</div>
+          <h3 class="car-name">Mercedes Classe A</h3>
+          <div class="silhouette">
+            <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 55 L36 26 Q50 15 80 15 L140 15 Q162 15 172 32 L180 55"/><path d="M10 55 L190 55"/><circle cx="55" cy="58" r="10" fill="currentColor"/><circle cx="155" cy="58" r="10" fill="currentColor"/></svg>
+          </div>
+          <div class="car-specs"><span>5 lug.</span><span>3 malas</span><span>Auto</span></div>
+          <div class="car-price-row"><div class="car-price">€68 <span class="per">/dia</span></div><span class="car-cta">Reservar →</span></div>
+        </article>
+
+        <article class="car-card">
+          <div class="car-class">Executivo</div>
+          <h3 class="car-name">BMW Série 3</h3>
+          <div class="silhouette">
+            <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 55 L34 24 Q50 12 80 12 L142 12 Q165 12 175 30 L185 55"/><path d="M8 55 L192 55"/><circle cx="55" cy="58" r="11" fill="currentColor"/><circle cx="158" cy="58" r="11" fill="currentColor"/></svg>
+          </div>
+          <div class="car-specs"><span>5 lug.</span><span>4 malas</span><span>Auto</span></div>
+          <div class="car-price-row"><div class="car-price">€89 <span class="per">/dia</span></div><span class="car-cta">Reservar →</span></div>
+        </article>
+
+        <article class="car-card">
+          <div class="car-class">SUV</div>
+          <h3 class="car-name">Audi Q5</h3>
+          <div class="silhouette">
+            <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 55 L30 22 Q44 10 78 10 L142 10 Q170 10 178 28 L186 55"/><path d="M8 55 L192 55"/><circle cx="55" cy="58" r="12" fill="currentColor"/><circle cx="160" cy="58" r="12" fill="currentColor"/></svg>
+          </div>
+          <div class="car-specs"><span>5 lug.</span><span>4 malas</span><span>Auto · 4×4</span></div>
+          <div class="car-price-row"><div class="car-price">€110 <span class="per">/dia</span></div><span class="car-cta">Reservar →</span></div>
+        </article>
+
+        <article class="car-card">
+          <div class="car-class">Familiar</div>
+          <h3 class="car-name">Mercedes Classe V</h3>
+          <div class="silhouette">
+            <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 55 L25 18 Q35 8 60 8 L160 8 Q178 8 184 22 L190 55"/><path d="M5 55 L195 55"/><circle cx="50" cy="58" r="11" fill="currentColor"/><circle cx="160" cy="58" r="11" fill="currentColor"/></svg>
+          </div>
+          <div class="car-specs"><span>7 lug.</span><span>6 malas</span><span>Auto</span></div>
+          <div class="car-price-row"><div class="car-price">€145 <span class="per">/dia</span></div><span class="car-cta">Reservar →</span></div>
+        </article>
+
+        <article class="car-card">
+          <div class="car-class">Eléctrico</div>
+          <h3 class="car-name">Tesla Model 3</h3>
+          <div class="silhouette">
+            <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 55 L36 24 Q52 12 80 12 L140 12 Q162 12 172 30 L182 55"/><path d="M8 55 L192 55"/><circle cx="55" cy="58" r="11" fill="currentColor"/><circle cx="155" cy="58" r="11" fill="currentColor"/></svg>
+          </div>
+          <div class="car-specs"><span>5 lug.</span><span>3 malas</span><span>Eléctrico</span></div>
+          <div class="car-price-row"><div class="car-price">€95 <span class="per">/dia</span></div><span class="car-cta">Reservar →</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="index.html" class="logo"><span class="logo-mark">VI</span><span>Viagens Intensas</span></a><p>Operador de viagens e aluguer de viaturas.</p></div>
+      <div class="footer-col"><h4>Catálogo</h4><ul><li><a href="catalogo.html?cat=Praias mais desejadas">Praias</a></li><li><a href="catalogo.html?cat=Pacotes ao melhor preço">Pacotes</a></li><li><a href="cruzeiros.html">Cruzeiros</a></li><li><a href="circuitos.html">Circuitos</a></li></ul></div>
+      <div class="footer-col"><h4>Serviços</h4><ul><li><a href="aluguer.html">Aluguer</a></li><li><a href="empresas.html">Empresas</a></li><li><a href="sobre.html">Sobre</a></li></ul></div>
+      <div class="footer-col"><h4>Contactos</h4><ul><li><a href="mailto:ola@viagensintensas.pt">ola@viagensintensas.pt</a></li><li><a href="tel:+351210000000">+351 210 000 000</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 VIAGENS INTENSAS</span><span>RNAVT EM CURSO</span></div>
+  </footer>
+
+  <script>
+    function alugSubmit(form) {
+      const fd = new FormData(form);
+      document.getElementById('aSuccessName').textContent = fd.get('nome');
+      document.getElementById('aSuccessEmail').textContent = fd.get('email');
+      form.style.display = 'none';
+      document.getElementById('alugSuccess').hidden = false;
+      document.getElementById('alugSuccess').scrollIntoView({ behavior: 'smooth' });
+    }
+    const t = new Date(); const t2 = new Date(); t.setDate(t.getDate() + 14); t2.setDate(t2.getDate() + 21);
+    document.querySelector('input[name="dataIni"]').value = t.toISOString().split('T')[0];
+    document.querySelector('input[name="dataFim"]').value = t2.toISOString().split('T')[0];
+    document.getElementById('menuToggle').addEventListener('click', () => {
+      document.getElementById('menuToggle').classList.toggle('open');
+      document.getElementById('nav').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="pageTitle">Viagens Intensas — Detalhes</title>
+  <meta name="description" id="pageDesc" content="Pacote de férias detalhado">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='28'%3E☀️%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="detalhe.css?v=4">
+</head>
+<body class="detalhe-body">
+
+  <!-- HEADER (replicado para consistência) -->
+  <header class="site-header" id="header">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">VI</span>
+      <span>Viagens Intensas</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="catalogo.html?cat=Pacotes ao melhor preço">Pacotes</a>
+      <a href="catalogo.html?cat=Praias mais desejadas">Praias</a>
+      <a href="cruzeiros.html">Cruzeiros</a>
+      <a href="circuitos.html">Circuitos</a>
+      <a href="aluguer.html">Aluguer</a>
+      <a href="contactos.html">Contactos</a>
+    </nav>
+
+    <a href="tel:+351210000000" class="header-phone">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      <span>210 000 000</span>
+    </a>
+
+    <a href="#booking" class="btn-primary header-cta">
+      Reservar
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- MAIN -->
+  <main id="main" class="loading">
+
+    <!-- Skeleton enquanto carrega -->
+    <div class="loader-state">
+      <div class="loader-spin"></div>
+      <p>A carregar oferta…</p>
+    </div>
+
+    <!-- BREADCRUMB -->
+    <nav class="breadcrumb" aria-label="Breadcrumb" hidden>
+      <a href="index.html">Início</a>
+      <span class="sep">›</span>
+      <a href="index.html#tabs-verao" id="bcCategory">Verão</a>
+      <span class="sep">›</span>
+      <span id="bcTitle"></span>
+    </nav>
+
+    <!-- HERO DETALHE -->
+    <section class="dh-hero" hidden>
+      <div class="dh-hero-bg">
+        <img id="heroImg" src="" alt="" loading="eager">
+      </div>
+      <div class="dh-hero-content">
+        <span class="dh-cat" id="heroCat"></span>
+        <h1 id="heroTitle"></h1>
+        <p class="dh-loc" id="heroLoc"></p>
+        <div class="dh-quick">
+          <div class="dh-quick-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span id="heroDur"></span>
+          </div>
+          <div class="dh-quick-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            <span id="heroPart"></span>
+          </div>
+          <div class="dh-quick-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+            <span id="heroReg"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYOUT 2 COLUNAS -->
+    <section class="dh-layout" hidden>
+
+      <div class="dh-main">
+
+        <!-- GALERIA -->
+        <div class="dh-gallery" id="gallery"></div>
+
+        <!-- DESCRIÇÃO -->
+        <section class="dh-block">
+          <h2>Sobre o destino</h2>
+          <p class="dh-desc" id="descricao"></p>
+        </section>
+
+        <!-- HIGHLIGHTS -->
+        <section class="dh-block">
+          <h2>O que torna especial</h2>
+          <ul class="dh-highlights" id="highlights"></ul>
+        </section>
+
+        <!-- INCLUÍDO / NÃO INCLUÍDO -->
+        <section class="dh-block">
+          <h2>O que está incluído</h2>
+          <div class="dh-includes">
+            <div class="dh-includes-col">
+              <h4 class="dh-yes">Incluído</h4>
+              <ul id="inclui"></ul>
+            </div>
+            <div class="dh-includes-col">
+              <h4 class="dh-no">Não incluído</h4>
+              <ul id="naoInclui"></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ITINERÁRIO -->
+        <section class="dh-block">
+          <h2>Itinerário dia a dia</h2>
+          <div class="dh-itinerary" id="itinerario"></div>
+        </section>
+
+        <!-- DATAS -->
+        <section class="dh-block">
+          <h2>Datas e preços</h2>
+          <div class="dh-dates" id="datas"></div>
+        </section>
+
+      </div>
+
+      <!-- SIDEBAR BOOKING -->
+      <aside class="dh-sidebar">
+        <div class="dh-booking" id="booking">
+          <div class="dh-price-block">
+            <span class="dh-price-from">desde</span>
+            <span class="dh-price-value" id="bkPrice">€0</span>
+            <span class="dh-price-per">por pessoa · quarto duplo</span>
+          </div>
+
+          <form class="dh-form" onsubmit="event.preventDefault(); detalheBookHandler(this);">
+            <label>
+              <span>Data preferida</span>
+              <select name="data" id="bkData"></select>
+            </label>
+            <label>
+              <span>Adultos</span>
+              <select name="adultos">
+                <option>1</option>
+                <option selected>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5+</option>
+              </select>
+            </label>
+            <label>
+              <span>Crianças (até 11 anos)</span>
+              <select name="criancas">
+                <option selected>0</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3+</option>
+              </select>
+            </label>
+            <label>
+              <span>O seu nome</span>
+              <input type="text" name="nome" required placeholder="Nome completo">
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required placeholder="o.seu@email.pt">
+            </label>
+            <label>
+              <span>Telefone</span>
+              <input type="tel" name="tel" required placeholder="+351 9XX XXX XXX">
+            </label>
+            <label>
+              <span>Notas (opcional)</span>
+              <textarea name="notas" rows="2" placeholder="Alergias, preferência de quarto, ocasião especial…"></textarea>
+            </label>
+
+            <button type="submit" class="dh-submit">
+              Pedir orçamento
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+
+            <p class="dh-fine">Resposta em 24h úteis. Sem compromisso.</p>
+          </form>
+
+          <div class="dh-trust">
+            <div class="dh-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+              Apoio 24/7 em viagem
+            </div>
+            <div class="dh-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Seguro de viagem incluído
+            </div>
+            <div class="dh-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h20l-2 13H4z"/><circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg>
+              Cancelamento gratuito até 30 dias antes
+            </div>
+          </div>
+        </div>
+      </aside>
+
+    </section>
+
+    <!-- RELACIONADOS -->
+    <section class="dh-block dh-related-section" hidden>
+      <div class="dh-related-head">
+        <h2>Sugestões semelhantes</h2>
+        <a href="index.html#tabs-verao" class="dh-related-all">Ver todos →</a>
+      </div>
+      <div class="dh-related" id="related"></div>
+    </section>
+
+    <!-- ERRO -->
+    <section class="dh-error" id="errorState" hidden>
+      <h2>Oferta não encontrada</h2>
+      <p>A referência indicada não existe ou já não está disponível.</p>
+      <a href="index.html" class="btn-primary">Voltar ao início</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">VI</span>
+          <span>Viagens Intensas</span>
+        </a>
+        <p>Operador de viagens e aluguer de viaturas. Lisboa, Portugal. Cada viagem, desenhada à mão.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Catálogo</h4>
+        <ul>
+          <li><a href="catalogo.html?cat=Praias mais desejadas">Praias mais desejadas</a></li>
+          <li><a href="catalogo.html?cat=Pacotes ao melhor preço">Melhor preço</a></li>
+          <li><a href="cruzeiros.html">Cruzeiros</a></li>
+          <li><a href="circuitos.html">Circuitos</a></li>
+          <li><a href="algarve.html">Algarve & Sul de Espanha</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="aluguer.html">Aluguer de viaturas</a></li>
+          <li><a href="empresas.html">Empresas</a></li>
+          <li><a href="contactos.html#medida">Viagens à medida</a></li>
+          <li><a href="sobre.html">Sobre nós</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contactos</h4>
+        <ul>
+          <li><a href="mailto:ola@viagensintensas.pt">ola@viagensintensas.pt</a></li>
+          <li><a href="tel:+351210000000">+351 210 000 000</a></li>
+          <li><span>Lisboa · 09h–19h</span></li>
+          <li><span>Apoio 24/7 em viagem</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 VIAGENS INTENSAS · TODOS OS DIREITOS RESERVADOS</span>
+      <span>RNAVT EM CURSO · NIPC 000 000 000</span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="dh-lightbox" id="lightbox" hidden>
+    <button class="dh-lightbox-close" id="lbClose" aria-label="Fechar">×</button>
+    <button class="dh-lightbox-nav prev" id="lbPrev" aria-label="Anterior">‹</button>
+    <img id="lbImg" src="" alt="">
+    <button class="dh-lightbox-nav next" id="lbNext" aria-label="Seguinte">›</button>
+    <span class="dh-lightbox-counter" id="lbCounter"></span>
+  </div>
+
+  <script src="data.js?v=4"></script>
+  <script src="detalhe.js?v=4"></script>
+</body>
+</html>

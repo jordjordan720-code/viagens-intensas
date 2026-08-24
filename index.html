@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viagens Intensas — Férias de Verão 2026</title>
+  <meta name="description" content="Pacotes de férias de Verão para todo o mundo, aluguer de viaturas em Portugal e um único ponto de contacto. Garanta o seu lugar.">
+  <meta property="og:title" content="Viagens Intensas — Férias de Verão 2026">
+  <meta property="og:description" content="Pacotes de Verão desde €369 · Praias de sonho · Tudo incluído">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='28'%3E☀️%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Manrope:wght@200..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+
+  <!-- ============== HEADER ============== -->
+  <header class="site-header" id="header">
+    <a href="#" class="logo">
+      <span class="logo-mark">VI</span>
+      <span>Viagens Intensas</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="catalogo.html?cat=Pacotes ao melhor preço">Pacotes</a>
+      <a href="catalogo.html?cat=Praias mais desejadas">Praias</a>
+      <a href="cruzeiros.html">Cruzeiros</a>
+      <a href="circuitos.html">Circuitos</a>
+      <a href="aluguer.html">Aluguer</a>
+      <a href="contactos.html">Contactos</a>
+    </nav>
+
+    <a href="tel:+351210000000" class="header-phone">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      <span>210 000 000</span>
+    </a>
+
+    <a href="#melhor-preco" class="btn-primary header-cta">
+      Reservar
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============== HERO ============== -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=2400&q=80" alt="Praia paradisíaca ao pôr-do-sol" loading="eager">
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <span class="eyebrow">Verão 2026 · Garanta o seu lugar</span>
+        <h1>
+          <span class="line">Onde a viagem</span>
+          <span class="line"><span class="accent">começa</span> antes</span>
+          <span class="line">do voo descolar.</span>
+        </h1>
+        <p class="hero-sub">
+          Chegou o momento de marcar as suas férias de Verão ao melhor preço. Pacotes desenhados ao detalhe, voos directos, viaturas para todas as estradas e um único ponto de contacto.
+        </p>
+      </div>
+
+      <div class="hero-meta">
+        <div class="stat">
+          <span class="num">42</span>
+          <span class="label">Destinos curados</span>
+        </div>
+        <div class="stat">
+          <span class="num">7</span>
+          <span class="label">Viaturas na frota</span>
+        </div>
+        <div class="stat">
+          <span class="num">24/7</span>
+          <span class="label">Apoio em viagem</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== SEARCH WIDGET ============== -->
+  <div class="search-widget">
+    <div class="search-tabs">
+      <button class="search-tab active" data-tab="pacotes">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+        Pacotes
+      </button>
+      <button class="search-tab" data-tab="aluguer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 17h14M5 17a2 2 0 01-2-2v-3l1.5-4.5A2 2 0 016.4 6h11.2a2 2 0 011.9 1.5L21 12v3a2 2 0 01-2 2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+        Aluguer
+      </button>
+      <button class="search-tab" data-tab="circuitos">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 00-8 8c0 5.4 8 12 8 12s8-6.6 8-12a8 8 0 00-8-8z"/></svg>
+        Circuitos
+      </button>
+    </div>
+
+    <form class="search-form" onsubmit="event.preventDefault(); searchHandler();">
+      <div class="search-field">
+        <label>Destino</label>
+        <input type="text" placeholder="Para onde quer ir?" id="destinoInput">
+      </div>
+      <div class="search-field">
+        <label>Partida</label>
+        <input type="date" id="partidaInput">
+      </div>
+      <div class="search-field">
+        <label>Regresso</label>
+        <input type="date" id="regressoInput">
+      </div>
+      <div class="search-field">
+        <label>Viajantes</label>
+        <select>
+          <option>1 adulto</option>
+          <option selected>2 adultos</option>
+          <option>2 adultos · 1 criança</option>
+          <option>2 adultos · 2 crianças</option>
+          <option>3 adultos</option>
+          <option>4+ adultos</option>
+        </select>
+      </div>
+      <button type="submit" class="search-submit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        Procurar
+      </button>
+    </form>
+  </div>
+
+  <!-- ============== PRAIAS MAIS DESEJADAS ============== -->
+  <section class="desejadas" id="desejadas">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Verão · Topo de procura</span>
+        <h2>As praias mais <span class="accent">desejadas</span> estão aqui.</h2>
+      </div>
+      <p class="lead">
+        Quatro destinos onde o sol começa cedo e o mar parece pintado. Lugares limitados, datas curtas — quem reserva primeiro escolhe melhor.
+      </p>
+    </div>
+
+    <div class="desejadas-grid">
+      <a class="desejada-card reveal" href="detalhe.html?id=cabo-verde">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=900&q=80" alt="Cabo Verde — Sal" loading="lazy">
+        </div>
+        <div class="info">
+          <div class="country">África · Cabo Verde</div>
+          <h3>Cabo Verde</h3>
+          <div class="price">desde <strong>€411</strong></div>
+        </div>
+      </a>
+
+      <a class="desejada-card reveal" href="detalhe.html?id=ilhas-espanholas">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=900&q=80" alt="Ilhas Canárias" loading="lazy">
+        </div>
+        <div class="info">
+          <div class="country">Espanha · Atlântico</div>
+          <h3>Ilhas Espanholas</h3>
+          <div class="price">desde <strong>€369</strong></div>
+        </div>
+      </a>
+
+      <a class="desejada-card reveal" href="detalhe.html?id=caraibas">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=80" alt="Caraíbas" loading="lazy">
+        </div>
+        <div class="info">
+          <div class="country">Caraíbas</div>
+          <h3>Caraíbas</h3>
+          <div class="price">desde <strong>€846</strong></div>
+        </div>
+      </a>
+
+      <a class="desejada-card reveal" href="detalhe.html?id=brasil">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=900&q=80" alt="Brasil — Nordeste" loading="lazy">
+        </div>
+        <div class="info">
+          <div class="country">Brasil · Nordeste</div>
+          <h3>Brasil</h3>
+          <div class="price">desde <strong>€1.208</strong></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============== MELHOR PREÇO ============== -->
+  <section class="melhor-preco" id="melhor-preco">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Pacotes em destaque</span>
+        <h2>As suas férias ao <span class="accent">melhor preço</span>.</h2>
+      </div>
+      <p class="lead">
+        Voos ida/volta, estadia, transferes e seguro já dentro do valor. Quartos duplos, pequeno-almoço ou tudo incluído conforme o destino.
+      </p>
+    </div>
+
+    <div class="pacotes-list">
+
+      <a class="pacote reveal" href="detalhe.html?id=porto-santo">
+        <div class="pacote-img-wrap">
+          <img class="pacote-img" src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=900&q=80" alt="Porto Santo" loading="lazy">
+          <span class="pacote-badge">Mais procurado</span>
+        </div>
+        <div class="pacote-info">
+          <div class="pacote-tags">
+            <span class="pacote-tag">Voos + 7 noites</span>
+            <span class="pacote-tag">Pequeno-almoço</span>
+            <span class="pacote-tag">Saída de Lisboa</span>
+          </div>
+          <h3 class="pacote-title">Porto Santo — A praia dourada do Atlântico</h3>
+          <p class="pacote-desc">
+            Sete noites em hotel à beira-mar, voos directos do continente, transferes incluídos e nove quilómetros de areia para esticar a toalha.
+          </p>
+        </div>
+        <div class="pacote-meta">
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> 7 noites</div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/><circle cx="12" cy="12" r="10"/></svg> Voo directo</div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg> Pequeno-almoço</div>
+        </div>
+        <div class="pacote-price">
+          <span class="from">Desde</span>
+          <span class="value">€670</span>
+          <span class="per">por pessoa</span>
+          <span class="cta">Ver detalhes</span>
+        </div>
+      </a>
+
+      <a class="pacote reveal" href="detalhe.html?id=djerba">
+        <div class="pacote-img-wrap">
+          <img class="pacote-img" src="https://images.unsplash.com/photo-1535320903710-d993d3d77d29?w=900&q=80" alt="Djerba — Tunísia" loading="lazy">
+          <span class="pacote-badge">Tudo incluído</span>
+        </div>
+        <div class="pacote-info">
+          <div class="pacote-tags">
+            <span class="pacote-tag">Voos + 7 noites</span>
+            <span class="pacote-tag">Tudo incluído</span>
+            <span class="pacote-tag">Saída de Lisboa</span>
+          </div>
+          <h3 class="pacote-title">Djerba — A ilha mediterrânica esquecida</h3>
+          <p class="pacote-desc">
+            Resort 4★ frente ao Mediterrâneo, refeições e bebidas todas incluídas, voos charter directos e medina de Houmt Souk a passos do hotel.
+          </p>
+        </div>
+        <div class="pacote-meta">
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> 7 noites</div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg> Voo directo</div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg> Resort 4★</div>
+        </div>
+        <div class="pacote-price">
+          <span class="from">Desde</span>
+          <span class="value">€674</span>
+          <span class="per">por pessoa</span>
+          <span class="cta">Ver detalhes</span>
+        </div>
+      </a>
+
+      <a class="pacote reveal" href="detalhe.html?id=hurghada">
+        <div class="pacote-img-wrap">
+          <img class="pacote-img" src="https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?w=900&q=80" alt="Hurghada — Egito" loading="lazy">
+          <span class="pacote-badge">Mar Vermelho</span>
+        </div>
+        <div class="pacote-info">
+          <div class="pacote-tags">
+            <span class="pacote-tag">Voos + 7 noites</span>
+            <span class="pacote-tag">Tudo incluído</span>
+            <span class="pacote-tag">Lisboa / Porto</span>
+          </div>
+          <h3 class="pacote-title">Hurghada — Mergulho no Mar Vermelho</h3>
+          <p class="pacote-desc">
+            Resort à beira-mar com snorkeling à porta, recifes a vinte minutos de barco, animação noturna incluída e excursões opcionais ao Cairo.
+          </p>
+        </div>
+        <div class="pacote-meta">
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> 7 noites</div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg> Voo directo</div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg> Resort 5★</div>
+        </div>
+        <div class="pacote-price">
+          <span class="from">Desde</span>
+          <span class="value">€813</span>
+          <span class="per">por pessoa</span>
+          <span class="cta">Ver detalhes</span>
+        </div>
+      </a>
+
+      <a class="pacote reveal" href="detalhe.html?id=albania">
+        <div class="pacote-img-wrap">
+          <img class="pacote-img" src="https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?w=900&q=80" alt="Albânia — Riviera Albanesa" loading="lazy">
+          <span class="pacote-badge">Novidade</span>
+        </div>
+        <div class="pacote-info">
+          <div class="pacote-tags">
+            <span class="pacote-tag">Voos + 7 noites</span>
+            <span class="pacote-tag">Pequeno-almoço</span>
+            <span class="pacote-tag">Saída do Porto</span>
+          </div>
+          <h3 class="pacote-title">Albânia — A próxima Riviera europeia</h3>
+          <p class="pacote-desc">
+            Sete noites na Riviera albanesa entre Saranda e Ksamil, hotel quatro estrelas, dia em barco até Vlorë e ainda Butrint Património Mundial.
+          </p>
+        </div>
+        <div class="pacote-meta">
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> 7 noites</div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg> Voo + escala</div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg> Hotel 4★</div>
+        </div>
+        <div class="pacote-price">
+          <span class="from">Desde</span>
+          <span class="value">€896</span>
+          <span class="per">por pessoa</span>
+          <span class="cta">Ver detalhes</span>
+        </div>
+      </a>
+
+    </div>
+
+    <p class="pacote-disclaimer reveal">
+      * Inclui: voos ida/volta classe económica, estadia, transferes e seguro de viagem. Valor por pessoa em quarto duplo. Não inclui taxas de reserva.
+    </p>
+  </section>
+
+  <!-- ============== TABS · ONDE SERÁ O VERÃO ============== -->
+  <section class="tabs-verao" id="tabs-verao">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Roteiros · Verão 2026</span>
+        <h2>Onde será o <span class="accent">Verão</span> este ano?</h2>
+      </div>
+      <p class="lead">
+        Três caminhos diferentes para a mesma estação. Escolha o ritmo: ilhas e pôr-do-sol, África vibrante ou destinos fora do mapa habitual.
+      </p>
+    </div>
+
+    <div class="tabs-nav reveal">
+      <button class="tab-btn active" data-pane="gregas">Ilhas Gregas</button>
+      <button class="tab-btn" data-pane="africa">Praias de África</button>
+      <button class="tab-btn" data-pane="mais">Mais Ofertas</button>
+    </div>
+
+    <div class="tabs-panes">
+
+      <div class="tab-pane active" data-pane="gregas">
+        <div class="tab-list">
+          <a class="tab-item" href="detalhe.html?id=mykonos">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=900&q=80" alt="Mykonos" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>Mykonos</h4>
+              <p>Voos + 7 noites · Pequeno-almoço · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€654</strong></div>
+          </a>
+          <a class="tab-item" href="detalhe.html?id=rodes">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1571536802807-30451e3955d8?w=900&q=80" alt="Rodes" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>Rodes</h4>
+              <p>Voos + 7 noites · Meia pensão · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€729</strong></div>
+          </a>
+          <a class="tab-item" href="detalhe.html?id=santorini">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=900&q=80" alt="Santorini" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>Santorini</h4>
+              <p>Voos + 5 noites · Boutique em Oia · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€983</strong></div>
+          </a>
+          <a class="tab-item" href="detalhe.html?id=creta">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?w=900&q=80" alt="Creta" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>Creta</h4>
+              <p>Voos + 7 noites · Tudo incluído · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€1.124</strong></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="tab-pane" data-pane="africa">
+        <div class="tab-list">
+          <a class="tab-item" href="detalhe.html?id=hammamet">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=900&q=80" alt="Hammamet — Tunísia" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>Hammamet</h4>
+              <p>Voos + 7 noites · Tudo incluído · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€748</strong></div>
+          </a>
+          <a class="tab-item" href="detalhe.html?id=sao-tome">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1532153259564-a5f24f261f51?w=900&q=80" alt="São Tomé" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>São Tomé</h4>
+              <p>Voos + 7 noites · Pequeno-almoço · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€958</strong></div>
+          </a>
+          <a class="tab-item" href="detalhe.html?id=egito-costa-norte">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1572252009286-268acec5ca0a?w=900&q=80" alt="Egito · Costa Norte" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>Egito · Costa Norte</h4>
+              <p>Voos + 7 noites · Tudo incluído · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€968</strong></div>
+          </a>
+          <a class="tab-item" href="detalhe.html?id=senegal">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=900&q=80" alt="Senegal" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>Senegal</h4>
+              <p>Voos + 7 noites · Meia pensão · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€1.238</strong></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="tab-pane" data-pane="mais">
+        <div class="tab-list">
+          <a class="tab-item" href="detalhe.html?id=palermo">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1543731068-7e0f5beff43a?w=900&q=80" alt="Palermo — Sicília" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>Palermo</h4>
+              <p>Voos + 5 noites · Pequeno-almoço · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€750</strong></div>
+          </a>
+          <a class="tab-item" href="detalhe.html?id=miami">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1535498730771-e735b998cd64?w=900&q=80" alt="Miami" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>Miami</h4>
+              <p>Voos + 6 noites · Hotel South Beach · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€931</strong></div>
+          </a>
+          <a class="tab-item" href="detalhe.html?id=krabi">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1537956965359-7573183d1f57?w=900&q=80" alt="Krabi · Tailândia" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>Krabi</h4>
+              <p>Voos + 9 noites · Pequeno-almoço · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€1.294</strong></div>
+          </a>
+          <a class="tab-item" href="detalhe.html?id=seychelles">
+            <div class="ti-img"><img src="https://images.unsplash.com/photo-1589197331516-4d84b72ebde3?w=900&q=80" alt="Seychelles" loading="lazy"></div>
+            <div class="ti-body">
+              <h4>Seychelles</h4>
+              <p>Voos + 7 noites · Meia pensão · Saída de Lisboa</p>
+            </div>
+            <div class="ti-price"><span>desde</span><strong>€1.738</strong></div>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============== PRAIAS DE SONHO ============== -->
+  <section class="sonho">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Premium · Pequenos paraísos</span>
+        <h2>Praias de <span class="accent">sonho</span> a não perder.</h2>
+      </div>
+      <p class="lead">
+        Para quem quer uma estação diferente. Resorts em pé de areia, voos com transferes privados, atendimento dedicado.
+      </p>
+    </div>
+
+    <div class="sonho-grid">
+      <a class="sonho-card reveal" href="detalhe.html?id=sharm">
+        <div class="sonho-img"><img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=900&q=80" alt="Sharm el Sheikh" loading="lazy"></div>
+        <div class="sonho-info">
+          <div class="sonho-cat">Egito</div>
+          <h3>Sharm el Sheikh</h3>
+          <p>Voos + 7 noites · Tudo incluído · Saída do Porto</p>
+          <div class="sonho-price"><span>desde</span><strong>€847</strong></div>
+        </div>
+      </a>
+
+      <a class="sonho-card reveal" href="detalhe.html?id=phuket">
+        <div class="sonho-img"><img src="https://images.unsplash.com/photo-1537956965359-7573183d1f57?w=900&q=80" alt="Phuket" loading="lazy"></div>
+        <div class="sonho-info">
+          <div class="sonho-cat">Tailândia</div>
+          <h3>Phuket</h3>
+          <p>Voos + 7 noites · Pequeno-almoço · Lisboa/Porto</p>
+          <div class="sonho-price"><span>desde</span><strong>€1.210</strong></div>
+        </div>
+      </a>
+
+      <a class="sonho-card reveal" href="detalhe.html?id=mauricia">
+        <div class="sonho-img"><img src="https://images.unsplash.com/photo-1589197331516-4d84b72ebde3?w=900&q=80" alt="Maurícia" loading="lazy"></div>
+        <div class="sonho-info">
+          <div class="sonho-cat">Oceano Índico</div>
+          <h3>Maurícia</h3>
+          <p>Voos + 7 noites · Estadia em resort · Lisboa/Porto</p>
+          <div class="sonho-price"><span>desde</span><strong>€1.532</strong></div>
+        </div>
+      </a>
+
+      <a class="sonho-card reveal" href="detalhe.html?id=maldivas">
+        <div class="sonho-img"><img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=900&q=80" alt="Maldivas" loading="lazy"></div>
+        <div class="sonho-info">
+          <div class="sonho-cat">Oceano Índico</div>
+          <h3>Maldivas</h3>
+          <p>Voos + 7 noites · Tudo incluído · Saída de Lisboa</p>
+          <div class="sonho-price"><span>desde</span><strong>€1.818</strong></div>
+        </div>
+      </a>
+
+      <a class="sonho-card reveal" href="detalhe.html?id=zanzibar">
+        <div class="sonho-img"><img src="https://images.unsplash.com/photo-1562184552-997c461abbe6?w=900&q=80" alt="Zanzibar" loading="lazy"></div>
+        <div class="sonho-info">
+          <div class="sonho-cat">Tanzânia</div>
+          <h3>Zanzibar</h3>
+          <p>Voos + 7 noites · Tudo incluído · Saída de Lisboa</p>
+          <div class="sonho-price"><span>desde</span><strong>€2.163</strong></div>
+        </div>
+      </a>
+
+      <a class="sonho-card reveal" href="detalhe.html?id=bali">
+        <div class="sonho-img"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900&q=80" alt="Bali" loading="lazy"></div>
+        <div class="sonho-info">
+          <div class="sonho-cat">Indonésia</div>
+          <h3>Bali</h3>
+          <p>Voos + 9 noites · Villa + resort · Lisboa/Porto</p>
+          <div class="sonho-price"><span>desde</span><strong>€1.690</strong></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============== BANNER ALGARVE ============== -->
+  <section class="banner-algarve reveal">
+    <div class="banner-bg">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=2000&q=80" alt="Algarve · Praia" loading="lazy">
+    </div>
+    <div class="banner-inner">
+      <span class="eyebrow">Portugal · Espanha</span>
+      <h2>Algarve e Sul de Espanha. <span class="accent">As melhores praias</span> para as suas férias.</h2>
+      <p>Sem voo, sem fuso horário, sem desculpas. Pacotes com viatura ou apenas alojamento, partidas em qualquer dia da semana.</p>
+      <a href="algarve.html" class="btn-primary banner-cta">
+        Ver pacotes Algarve
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============== ALUGUER (FROTA) ============== -->
+  <section class="aluguer" id="aluguer">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Aluguer · Sete viaturas, todas as estradas</span>
+        <h2>A sua viagem <span class="accent">por terra</span> também é nossa.</h2>
+      </div>
+      <p class="lead">
+        Frota própria, manutenção interna, entrega no aeroporto de Lisboa, Porto ou Faro. Sem custos escondidos no balcão.
+      </p>
+    </div>
+
+    <div class="frota-grid">
+
+      <article class="car-card reveal">
+        <div class="car-class">Citadino</div>
+        <h3 class="car-name">Fiat 500</h3>
+        <div class="silhouette">
+          <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M30 55 L40 35 Q50 25 70 25 L120 25 Q140 25 150 35 L165 55"/>
+            <path d="M20 55 L180 55"/>
+            <circle cx="55" cy="58" r="9" fill="currentColor"/>
+            <circle cx="145" cy="58" r="9" fill="currentColor"/>
+            <line x1="90" y1="28" x2="90" y2="50"/>
+          </svg>
+        </div>
+        <div class="car-specs">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>2 lug.</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 00-2-2H5a2 2 0 00-2 2"/><path d="M3 8v10a2 2 0 002 2h14a2 2 0 002-2V8"/><line x1="12" y1="11" x2="12" y2="17"/></svg>1 mala</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Manual</span>
+        </div>
+        <div class="car-price-row">
+          <div class="car-price">€25 <span class="per">/dia</span></div>
+          <span class="car-cta">Reservar →</span>
+        </div>
+      </article>
+
+      <article class="car-card reveal">
+        <div class="car-class">Económico</div>
+        <h3 class="car-name">Renault Clio</h3>
+        <div class="silhouette">
+          <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M25 55 L40 30 Q55 20 80 20 L130 20 Q150 20 160 35 L170 55"/>
+            <path d="M15 55 L185 55"/>
+            <circle cx="55" cy="58" r="9" fill="currentColor"/>
+            <circle cx="150" cy="58" r="9" fill="currentColor"/>
+            <line x1="100" y1="22" x2="100" y2="48"/>
+          </svg>
+        </div>
+        <div class="car-specs">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>4 lug.</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 00-2-2H5a2 2 0 00-2 2"/><path d="M3 8v10a2 2 0 002 2h14a2 2 0 002-2V8"/><line x1="12" y1="11" x2="12" y2="17"/></svg>2 malas</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Manual</span>
+        </div>
+        <div class="car-price-row">
+          <div class="car-price">€32 <span class="per">/dia</span></div>
+          <span class="car-cta">Reservar →</span>
+        </div>
+      </article>
+
+      <article class="car-card reveal">
+        <div class="car-class">Compacto</div>
+        <h3 class="car-name">Volkswagen Golf</h3>
+        <div class="silhouette">
+          <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M22 55 L38 28 Q52 18 80 18 L135 18 Q155 18 165 33 L175 55"/>
+            <path d="M12 55 L188 55"/>
+            <circle cx="55" cy="58" r="10" fill="currentColor"/>
+            <circle cx="150" cy="58" r="10" fill="currentColor"/>
+            <line x1="100" y1="20" x2="100" y2="50"/>
+          </svg>
+        </div>
+        <div class="car-specs">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>5 lug.</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 00-2-2H5a2 2 0 00-2 2"/><path d="M3 8v10a2 2 0 002 2h14a2 2 0 002-2V8"/><line x1="12" y1="11" x2="12" y2="17"/></svg>3 malas</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Auto</span>
+        </div>
+        <div class="car-price-row">
+          <div class="car-price">€45 <span class="per">/dia</span></div>
+          <span class="car-cta">Reservar →</span>
+        </div>
+      </article>
+
+      <article class="car-card reveal">
+        <div class="car-class">Premium</div>
+        <h3 class="car-name">Mercedes Classe A</h3>
+        <div class="silhouette">
+          <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M20 55 L36 26 Q50 15 80 15 L140 15 Q162 15 172 32 L180 55"/>
+            <path d="M10 55 L190 55"/>
+            <circle cx="55" cy="58" r="10" fill="currentColor"/>
+            <circle cx="155" cy="58" r="10" fill="currentColor"/>
+            <line x1="105" y1="17" x2="105" y2="50"/>
+          </svg>
+        </div>
+        <div class="car-specs">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>5 lug.</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 00-2-2H5a2 2 0 00-2 2"/><path d="M3 8v10a2 2 0 002 2h14a2 2 0 002-2V8"/><line x1="12" y1="11" x2="12" y2="17"/></svg>3 malas</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Auto</span>
+        </div>
+        <div class="car-price-row">
+          <div class="car-price">€68 <span class="per">/dia</span></div>
+          <span class="car-cta">Reservar →</span>
+        </div>
+      </article>
+
+      <article class="car-card reveal">
+        <div class="car-class">Executivo</div>
+        <h3 class="car-name">BMW Série 3</h3>
+        <div class="silhouette">
+          <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M18 55 L34 24 Q50 12 80 12 L142 12 Q165 12 175 30 L185 55"/>
+            <path d="M8 55 L192 55"/>
+            <circle cx="55" cy="58" r="11" fill="currentColor"/>
+            <circle cx="158" cy="58" r="11" fill="currentColor"/>
+            <line x1="108" y1="14" x2="108" y2="50"/>
+          </svg>
+        </div>
+        <div class="car-specs">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>5 lug.</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 00-2-2H5a2 2 0 00-2 2"/><path d="M3 8v10a2 2 0 002 2h14a2 2 0 002-2V8"/><line x1="12" y1="11" x2="12" y2="17"/></svg>4 malas</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Auto</span>
+        </div>
+        <div class="car-price-row">
+          <div class="car-price">€89 <span class="per">/dia</span></div>
+          <span class="car-cta">Reservar →</span>
+        </div>
+      </article>
+
+      <article class="car-card reveal">
+        <div class="car-class">SUV</div>
+        <h3 class="car-name">Audi Q5</h3>
+        <div class="silhouette">
+          <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M18 55 L30 22 Q44 10 78 10 L142 10 Q170 10 178 28 L186 55"/>
+            <path d="M8 55 L192 55"/>
+            <circle cx="55" cy="58" r="12" fill="currentColor"/>
+            <circle cx="160" cy="58" r="12" fill="currentColor"/>
+            <line x1="108" y1="12" x2="108" y2="50"/>
+          </svg>
+        </div>
+        <div class="car-specs">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>5 lug.</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 00-2-2H5a2 2 0 00-2 2"/><path d="M3 8v10a2 2 0 002 2h14a2 2 0 002-2V8"/><line x1="12" y1="11" x2="12" y2="17"/></svg>4 malas</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Auto · 4×4</span>
+        </div>
+        <div class="car-price-row">
+          <div class="car-price">€110 <span class="per">/dia</span></div>
+          <span class="car-cta">Reservar →</span>
+        </div>
+      </article>
+
+      <article class="car-card reveal">
+        <div class="car-class">Familiar / Grupo</div>
+        <h3 class="car-name">Mercedes Classe V</h3>
+        <div class="silhouette">
+          <svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M15 55 L25 18 Q35 8 60 8 L160 8 Q178 8 184 22 L190 55"/>
+            <path d="M5 55 L195 55"/>
+            <circle cx="50" cy="58" r="11" fill="currentColor"/>
+            <circle cx="160" cy="58" r="11" fill="currentColor"/>
+            <line x1="80" y1="9" x2="80" y2="50"/>
+            <line x1="125" y1="9" x2="125" y2="50"/>
+          </svg>
+        </div>
+        <div class="car-specs">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>7 lug.</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 00-2-2H5a2 2 0 00-2 2"/><path d="M3 8v10a2 2 0 002 2h14a2 2 0 002-2V8"/><line x1="12" y1="11" x2="12" y2="17"/></svg>6 malas</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Auto</span>
+        </div>
+        <div class="car-price-row">
+          <div class="car-price">€145 <span class="per">/dia</span></div>
+          <span class="car-cta">Reservar →</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============== GUIA DE VERÃO (FAQ) ============== -->
+  <section class="guia" id="guia">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Guia de Verão · Perguntas frequentes</span>
+        <h2>O que precisa saber, <span class="accent">antes</span> de reservar.</h2>
+      </div>
+      <p class="lead">
+        Dez perguntas que ouvimos todos os dias. As respostas são as que daríamos a um amigo a planear a viagem.
+      </p>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item reveal">
+        <summary>Qual é o melhor destino para férias em família com crianças?</summary>
+        <div class="faq-body">
+          <p>Para crianças até aos 10 anos, o trio que mais funciona é Porto Santo, Algarve e Cabo Verde — voos curtos ou directos, sem fuso horário relevante e resorts com kids club incluído. Quando pedimos o orçamento, indicamos sempre quartos família ou comunicantes; faz toda a diferença a meio das férias.</p>
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>Há praias exclusivas, sem confusão, mesmo em Agosto?</summary>
+        <div class="faq-body">
+          <p>Sim. Albânia (Ksamil), São Tomé, Maurícia e parte das Seychelles são destinos onde Agosto continua a ser época baixa local — significa praia limpa, sem espreguiçadeiras coladas e preços metade dos das ilhas gregas. Para quem prefere Europa, recomendamos Sicília fora de Taormina.</p>
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>Quais os destinos europeus a descobrir este ano?</summary>
+        <div class="faq-body">
+          <p>Albânia (sobretudo a Riviera entre Saranda e Vlorë), as ilhas eólias em Itália, Madeira interior (não a costa) e o norte da Sardenha. São lugares onde os preços ainda não acompanharam a procura — daqui a duas estações deixarão de o ser.</p>
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>Quais são os destinos mais baratos para o Verão?</summary>
+        <div class="faq-body">
+          <p>Por ordem de melhor relação qualidade-preço: Tunísia (Hammamet, Djerba), Albânia, Egito (Hurghada), Cabo Verde fora de São Vicente, e Algarve em saídas de domingo a quinta. Em todos, com voos directos e estadia incluída, conseguem-se sete noites abaixo dos €750.</p>
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>Tudo incluído ou só alojamento, qual a melhor opção?</summary>
+        <div class="faq-body">
+          <p>Regra simples: para destinos onde comer fora é caro ou difícil (Maldivas, ilhas remotas, resorts isolados), tudo incluído. Para destinos com tradição gastronómica (Itália, Grécia, Portugal, Marrocos), só alojamento — o melhor da viagem está nas tascas locais, não no buffet.</p>
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>Porquê Cabo Verde e Caraíbas no Verão português?</summary>
+        <div class="faq-body">
+          <p>Cabo Verde tem 27°C estáveis o ano inteiro; Junho-Setembro é época seca e ventosa, óptima para windsurf. Caraíbas: Junho-Outubro é estação de furacões, mas Aruba, Curaçao e Bonaire ficam fora do corredor — voo de oito horas e zero risco.</p>
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>O Brasil vale a pena no Verão português?</summary>
+        <div class="faq-body">
+          <p>Vale, mas com escolha certa: o nordeste (Pipa, Jericoacoara, Maragogi) tem sol forte e chuva quase nula entre Julho e Setembro. Rio e São Paulo estão em pleno inverno — agradável, mas sem praia. Indicamos sempre voos com escala via Lisboa, mais baratos que directos.</p>
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>É seguro viajar para o Egito?</summary>
+        <div class="faq-body">
+          <p>As zonas turísticas do Mar Vermelho (Hurghada, Sharm el Sheikh, Marsa Alam) são consideradas seguras pelo Ministério dos Negócios Estrangeiros. Os resorts são fechados, com transferes directos do aeroporto. Recomendamos apenas evitar Sinai Norte e fronteira com a Líbia — destinos que não vendemos.</p>
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>Onde encontrar diversão noturna?</summary>
+        <div class="faq-body">
+          <p>Mykonos, Ibiza e Dubrovnik continuam a ser referência, mas com preços agressivos. Alternativas com a mesma vida noturna a metade do preço: Hvar (Croácia), Mikonos paralelo em Folegandros, e Carvoeiro/Lagos no Algarve durante Julho.</p>
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>Reservar com agência ou directamente?</summary>
+        <div class="faq-body">
+          <p>Para voo + hotel simples, a diferença de preço é marginal e o booking directo serve. Para circuitos, viagens a destinos remotos, viagens de núpcias ou viagens com crianças: a agência inclui seguro de viagem, apoio 24/7, alterações sem custos e responsabilidade legal pelo conjunto. Em qualquer imprevisto, há um número directo, não um chatbot.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============== NEWSLETTER ============== -->
+  <section class="newsletter" id="contactos">
+    <div class="newsletter-inner reveal">
+      <span class="eyebrow">Boletim mensal</span>
+      <h2>As <span class="accent">próximas ofertas</span>, antes de toda a gente.</h2>
+      <p class="lead">Uma vez por mês, três a cinco propostas escolhidas a dedo e datas em que valem mesmo a pena. Nada mais.</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); subscribeHandler(this);">
+        <input type="email" placeholder="o.seu@email.pt" required>
+        <button type="submit">Subscrever</button>
+      </form>
+      <p class="newsletter-fine">Sem spam. Pode sair a qualquer momento.</p>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-mark">VI</span>
+          <span>Viagens Intensas</span>
+        </a>
+        <p>Operador de viagens e aluguer de viaturas. Lisboa, Portugal. Cada viagem, desenhada à mão.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Catálogo</h4>
+        <ul>
+          <li><a href="catalogo.html?cat=Praias mais desejadas">Praias mais desejadas</a></li>
+          <li><a href="catalogo.html?cat=Pacotes ao melhor preço">Melhor preço</a></li>
+          <li><a href="cruzeiros.html">Cruzeiros</a></li>
+          <li><a href="circuitos.html">Circuitos</a></li>
+          <li><a href="algarve.html">Algarve & Sul de Espanha</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="aluguer.html">Aluguer de viaturas</a></li>
+          <li><a href="empresas.html">Empresas</a></li>
+          <li><a href="contactos.html#medida">Viagens à medida</a></li>
+          <li><a href="sobre.html">Sobre nós</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contactos</h4>
+        <ul>
+          <li><a href="mailto:ola@viagensintensas.pt">ola@viagensintensas.pt</a></li>
+          <li><a href="tel:+351210000000">+351 210 000 000</a></li>
+          <li><span>Lisboa · 09h–19h</span></li>
+          <li><span>Apoio 24/7 em viagem</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 VIAGENS INTENSAS · TODOS OS DIREITOS RESERVADOS</span>
+      <span>RNAVT EM CURSO · NIPC 000 000 000</span>
+    </div>
+  </footer>
+
+  <script src="app.js?v=4"></script>
+</body>
+</html>

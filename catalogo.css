@@ -1,0 +1,279 @@
+/* =============================================================
+   VIAGENS INTENSAS — Catálogo
+   ============================================================= */
+
+/* HERO catálogo */
+.cat-hero {
+  position: relative;
+  min-height: 320px;
+  display: flex;
+  align-items: flex-end;
+  padding: 3rem var(--pad-edge) 2.5rem;
+  color: #fff;
+  overflow: hidden;
+}
+.cat-hero-bg { position: absolute; inset: 0; z-index: 0; }
+.cat-hero-bg img { width: 100%; height: 100%; object-fit: cover; }
+.cat-hero-bg::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(10, 25, 50, 0.3) 0%, rgba(10, 25, 50, 0.85) 100%);
+}
+.cat-hero-content {
+  position: relative; z-index: 1;
+  max-width: var(--container);
+  width: 100%;
+  margin: 0 auto;
+}
+.breadcrumb.light { color: rgba(255, 255, 255, 0.85); margin-bottom: 1rem; }
+.breadcrumb.light a { color: #fff; }
+.breadcrumb.light a:hover { color: #ffd860; }
+.cat-hero h1 {
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  color: #fff;
+  font-weight: 800;
+  margin-bottom: 0.6rem;
+  letter-spacing: -0.02em;
+}
+.cat-lead {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1.05rem;
+  max-width: 60ch;
+  line-height: 1.6;
+}
+
+/* TOOLBAR */
+.cat-toolbar {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  padding: 1.4rem var(--pad-edge);
+  position: sticky;
+  top: 72px;
+  z-index: 30;
+  box-shadow: var(--shadow-sm);
+}
+.cat-toolbar-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: flex;
+  align-items: end;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+.cat-filters {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.8rem;
+  flex: 1;
+}
+.cat-filter {
+  display: grid;
+  gap: 0.3rem;
+}
+.cat-filter span {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-mid);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.cat-filter select,
+.cat-filter input {
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  background: var(--bg-soft);
+  color: var(--text);
+  outline: none;
+  font-weight: 500;
+  transition: 0.15s var(--ease);
+}
+.cat-filter select:focus,
+.cat-filter input:focus {
+  border-color: var(--brand);
+  background: #fff;
+  box-shadow: 0 0 0 3px var(--brand-light);
+}
+.cat-results-count {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-mid);
+  white-space: nowrap;
+  padding-bottom: 0.4rem;
+}
+
+/* RESULTS GRID */
+.cat-results {
+  padding: 3rem var(--pad-edge);
+  background: var(--bg-soft);
+  min-height: 60vh;
+}
+.cat-grid {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.cat-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: 0.3s var(--ease);
+  display: block;
+  cursor: pointer;
+}
+.cat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.cat-card-img {
+  height: 220px;
+  position: relative;
+  overflow: hidden;
+}
+.cat-card-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: 0.5s var(--ease);
+}
+.cat-card:hover .cat-card-img img { transform: scale(1.06); }
+.cat-card-badge {
+  position: absolute;
+  top: 0.8rem; left: 0.8rem;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.32rem 0.7rem;
+  border-radius: 999px;
+}
+.cat-card-body {
+  padding: 1.2rem 1.3rem 1.4rem;
+}
+.cat-card-cat {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brand);
+  margin-bottom: 0.4rem;
+}
+.cat-card-body h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+.cat-card-pais {
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  margin-bottom: 1rem;
+}
+.cat-card-meta {
+  display: flex;
+  gap: 0.7rem;
+  font-size: 0.78rem;
+  color: var(--text-mid);
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.cat-card-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: var(--bg-soft);
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+}
+.cat-card-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.cat-card-price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+.cat-card-price small {
+  font-size: 0.75rem;
+  color: var(--text-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+.cat-card-price strong {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1;
+}
+.cat-card-cta {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--brand);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: 0.2s var(--ease);
+}
+.cat-card:hover .cat-card-cta { color: var(--brand-dark); transform: translateX(2px); }
+.cat-card-cta::after { content: "→"; }
+
+.cat-empty {
+  max-width: 500px;
+  margin: 4rem auto;
+  text-align: center;
+  background: #fff;
+  padding: 3rem 2rem;
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+}
+.cat-empty h3 { margin-bottom: 0.7rem; font-size: 1.4rem; }
+.cat-empty p { color: var(--text-mid); margin-bottom: 1.5rem; }
+
+/* CTA */
+.cat-cta {
+  background: var(--brand);
+  color: #fff;
+  padding: 4rem var(--pad-edge);
+  text-align: center;
+}
+.cat-cta-inner {
+  max-width: 640px;
+  margin: 0 auto;
+}
+.cat-cta h2 {
+  color: #fff;
+  margin-bottom: 0.7rem;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+.cat-cta p {
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 1.5rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .cat-filters { grid-template-columns: repeat(3, 1fr); }
+  .cat-search { grid-column: span 3; }
+}
+@media (max-width: 880px) {
+  .cat-toolbar { position: static; }
+  .cat-filters { grid-template-columns: 1fr 1fr; }
+  .cat-search { grid-column: span 2; }
+  .cat-results-count { width: 100%; }
+}
+@media (max-width: 560px) {
+  .cat-grid { grid-template-columns: 1fr; }
+  .cat-filters { grid-template-columns: 1fr; }
+  .cat-search { grid-column: span 1; }
+}

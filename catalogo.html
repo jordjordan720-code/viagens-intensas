@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="pageTitle">Catálogo — Viagens Intensas</title>
+  <meta name="description" content="Catálogo completo de pacotes, cruzeiros e circuitos.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='28'%3E☀️%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="catalogo.css?v=4">
+</head>
+<body>
+
+  <header class="site-header" id="header">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">VI</span>
+      <span>Viagens Intensas</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="catalogo.html?cat=Pacotes ao melhor preço">Pacotes</a>
+      <a href="catalogo.html?cat=Praias mais desejadas">Praias</a>
+      <a href="cruzeiros.html">Cruzeiros</a>
+      <a href="circuitos.html">Circuitos</a>
+      <a href="aluguer.html">Aluguer</a>
+      <a href="contactos.html">Contactos</a>
+    </nav>
+
+    <a href="tel:+351210000000" class="header-phone">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      <span>210 000 000</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO catálogo -->
+  <section class="cat-hero">
+    <div class="cat-hero-bg"><img id="catHeroImg" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=2400&q=80" alt=""></div>
+    <div class="cat-hero-content">
+      <nav class="breadcrumb light">
+        <a href="index.html">Início</a>
+        <span class="sep">›</span>
+        <span id="catBreadcrumb">Catálogo</span>
+      </nav>
+      <h1 id="catTitle">Catálogo</h1>
+      <p id="catLead" class="cat-lead">Todas as ofertas curadas pela Viagens Intensas.</p>
+    </div>
+  </section>
+
+  <!-- TOOLBAR de filtros -->
+  <section class="cat-toolbar">
+    <div class="cat-toolbar-inner">
+
+      <div class="cat-filters">
+        <label class="cat-filter">
+          <span>Ordenar</span>
+          <select id="orderBy">
+            <option value="rec">Recomendados</option>
+            <option value="price-asc">Preço · menor primeiro</option>
+            <option value="price-desc">Preço · maior primeiro</option>
+            <option value="dur-asc">Duração · curta primeiro</option>
+            <option value="dur-desc">Duração · longa primeiro</option>
+            <option value="alpha">A-Z</option>
+          </select>
+        </label>
+
+        <label class="cat-filter">
+          <span>Preço máximo</span>
+          <select id="filterPrice">
+            <option value="">Qualquer</option>
+            <option value="500">Até €500</option>
+            <option value="800">Até €800</option>
+            <option value="1200">Até €1.200</option>
+            <option value="1800">Até €1.800</option>
+            <option value="3000">Até €3.000</option>
+          </select>
+        </label>
+
+        <label class="cat-filter">
+          <span>Regime</span>
+          <select id="filterRegime">
+            <option value="">Qualquer</option>
+            <option value="Tudo incluído">Tudo incluído</option>
+            <option value="Pequeno-almoço">Pequeno-almoço</option>
+            <option value="Meia pensão">Meia pensão</option>
+            <option value="Pensão completa">Pensão completa</option>
+          </select>
+        </label>
+
+        <label class="cat-filter">
+          <span>Partida</span>
+          <select id="filterPartida">
+            <option value="">Qualquer</option>
+            <option value="Lisboa">Lisboa</option>
+            <option value="Porto">Porto</option>
+            <option value="Lisboa / Porto">Lisboa / Porto</option>
+          </select>
+        </label>
+
+        <label class="cat-filter cat-search">
+          <span>Procurar</span>
+          <input type="search" id="searchBox" placeholder="Destino…">
+        </label>
+      </div>
+
+      <div class="cat-results-count" id="resultsCount">— resultados</div>
+
+    </div>
+  </section>
+
+  <!-- GRID -->
+  <section class="cat-results">
+    <div class="cat-grid" id="catGrid"></div>
+
+    <div class="cat-empty" id="catEmpty" hidden>
+      <h3>Sem resultados</h3>
+      <p>Tente ajustar os filtros ou ver outras categorias.</p>
+      <a href="index.html" class="btn-primary">Voltar ao início</a>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cat-cta">
+    <div class="cat-cta-inner">
+      <h2>Não encontra o que procura?</h2>
+      <p>Desenhamos viagens à medida. Diga-nos o que tem em mente e enviamos um orçamento em 24h.</p>
+      <a href="contactos.html" class="btn-primary">Pedir orçamento à medida →</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">VI</span>
+          <span>Viagens Intensas</span>
+        </a>
+        <p>Operador de viagens e aluguer de viaturas. Lisboa, Portugal. Cada viagem, desenhada à mão.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Catálogo</h4>
+        <ul>
+          <li><a href="catalogo.html?cat=Praias mais desejadas">Praias mais desejadas</a></li>
+          <li><a href="catalogo.html?cat=Pacotes ao melhor preço">Melhor preço</a></li>
+          <li><a href="cruzeiros.html">Cruzeiros</a></li>
+          <li><a href="circuitos.html">Circuitos</a></li>
+          <li><a href="algarve.html">Algarve</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="aluguer.html">Aluguer de viaturas</a></li>
+          <li><a href="empresas.html">Empresas</a></li>
+          <li><a href="contactos.html#medida">Viagens à medida</a></li>
+          <li><a href="sobre.html">Sobre nós</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contactos</h4>
+        <ul>
+          <li><a href="mailto:ola@viagensintensas.pt">ola@viagensintensas.pt</a></li>
+          <li><a href="tel:+351210000000">+351 210 000 000</a></li>
+          <li><span>Lisboa · 09h–19h</span></li>
+          <li><span>Apoio 24/7 em viagem</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 VIAGENS INTENSAS · TODOS OS DIREITOS RESERVADOS</span>
+      <span>RNAVT EM CURSO · NIPC 000 000 000</span>
+    </div>
+  </footer>
+
+  <script src="data.js?v=4"></script>
+  <script src="catalogo.js?v=4"></script>
+</body>
+</html>

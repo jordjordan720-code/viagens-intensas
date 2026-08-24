@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contactos — Viagens Intensas</title>
+  <meta name="description" content="Fale connosco. Formulário, telefone, email, lojas e horário.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='28'%3E☀️%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="paginas.css?v=4">
+</head>
+<body>
+
+  <header class="site-header" id="header">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">VI</span>
+      <span>Viagens Intensas</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="catalogo.html?cat=Pacotes ao melhor preço">Pacotes</a>
+      <a href="catalogo.html?cat=Praias mais desejadas">Praias</a>
+      <a href="cruzeiros.html">Cruzeiros</a>
+      <a href="circuitos.html">Circuitos</a>
+      <a href="aluguer.html">Aluguer</a>
+      <a href="contactos.html" class="active">Contactos</a>
+    </nav>
+    <a href="tel:+351210000000" class="header-phone">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      <span>210 000 000</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1521336575822-6da63fb45455?w=2400&q=80" alt=""></div>
+    <div class="page-hero-content">
+      <nav class="breadcrumb light">
+        <a href="index.html">Início</a>
+        <span class="sep">›</span>
+        <span>Contactos</span>
+      </nav>
+      <h1>Falar connosco</h1>
+      <p class="page-lead">Resposta em 24h úteis. Sem call-centers, sem chatbots — apenas pessoas que conhecem todos os destinos que vendem.</p>
+    </div>
+  </section>
+
+  <section class="page-block">
+    <div class="page-grid contactos-grid">
+
+      <div class="contactos-info">
+        <div class="contactos-card">
+          <h3>Telefone</h3>
+          <a href="tel:+351210000000" class="big-link">+351 210 000 000</a>
+          <p>Segunda a sábado, 09h00–19h00</p>
+        </div>
+
+        <div class="contactos-card">
+          <h3>Email</h3>
+          <a href="mailto:ola@viagensintensas.pt" class="big-link">ola@viagensintensas.pt</a>
+          <p>Resposta em 24h úteis</p>
+        </div>
+
+        <div class="contactos-card">
+          <h3>Lojas</h3>
+          <p><strong>Lisboa</strong><br>Av. da Liberdade, 200<br>1250-147 Lisboa</p>
+          <p style="margin-top:0.8rem"><strong>Porto</strong><br>Rua de Santa Catarina, 425<br>4000-446 Porto</p>
+        </div>
+
+        <div class="contactos-card">
+          <h3>Apoio em viagem 24/7</h3>
+          <a href="tel:+351935000000" class="big-link">+351 935 000 000</a>
+          <p>Apenas para clientes em viagem.<br>Voo cancelado, hotel com problema, viatura em pane.</p>
+        </div>
+      </div>
+
+      <div class="contactos-form-wrap" id="medida">
+        <h2>Pedir orçamento</h2>
+        <p>Diga-nos o que tem em mente. Respondemos com proposta em 24h úteis.</p>
+
+        <form id="contactForm" onsubmit="event.preventDefault(); contactSubmit(this);" class="page-form">
+          <div class="form-row">
+            <label>
+              <span>Nome completo *</span>
+              <input type="text" name="nome" required>
+            </label>
+            <label>
+              <span>Email *</span>
+              <input type="email" name="email" required>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span>Telefone</span>
+              <input type="tel" name="telefone" placeholder="+351 9XX XXX XXX">
+            </label>
+            <label>
+              <span>Tipo de viagem</span>
+              <select name="tipo">
+                <option>Pacote (voo + hotel)</option>
+                <option>Cruzeiro</option>
+                <option>Circuito cultural</option>
+                <option>Lua-de-mel</option>
+                <option>Viagem à medida</option>
+                <option>Empresas / Incentivos</option>
+                <option>Aluguer de viatura</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span>Destino preferido</span>
+              <input type="text" name="destino" placeholder="Ex.: Maldivas, ainda não decidi…">
+            </label>
+            <label>
+              <span>Datas (aproximadas)</span>
+              <input type="text" name="datas" placeholder="Ex.: primeira quinzena de Agosto">
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span>Adultos</span>
+              <select name="adultos">
+                <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option>
+              </select>
+            </label>
+            <label>
+              <span>Crianças</span>
+              <select name="criancas">
+                <option selected>0</option><option>1</option><option>2</option><option>3+</option>
+              </select>
+            </label>
+            <label>
+              <span>Orçamento por pessoa</span>
+              <select name="orcamento">
+                <option>Até €500</option>
+                <option selected>€500–€1.000</option>
+                <option>€1.000–€2.000</option>
+                <option>€2.000–€5.000</option>
+                <option>Mais de €5.000</option>
+                <option>Sem limite</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            <span>Mensagem</span>
+            <textarea name="mensagem" rows="4" placeholder="Quaisquer detalhes que ajudem a perceber o que procura — alergias, ocasião especial, preferência de hotéis…"></textarea>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="rgpd" required>
+            <span>Aceito a Política de Privacidade e o tratamento dos meus dados para resposta ao pedido. *</span>
+          </label>
+          <button type="submit" class="btn-primary">
+            Enviar pedido
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+
+        <div class="form-success" id="formSuccess" hidden>
+          <div class="form-success-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="5 13 10 18 19 8"/></svg>
+          </div>
+          <h3>Pedido recebido</h3>
+          <p>Obrigado, <span id="successName">cliente</span>. Recebemos o seu pedido e vamos responder em até 24h úteis para <span id="successEmail">o seu email</span>.</p>
+          <button type="button" class="btn-primary" onclick="window.location.href='index.html'">Voltar ao início</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">VI</span>
+          <span>Viagens Intensas</span>
+        </a>
+        <p>Operador de viagens e aluguer de viaturas. Lisboa, Portugal. Cada viagem, desenhada à mão.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Catálogo</h4>
+        <ul>
+          <li><a href="catalogo.html?cat=Praias mais desejadas">Praias</a></li>
+          <li><a href="catalogo.html?cat=Pacotes ao melhor preço">Melhor preço</a></li>
+          <li><a href="cruzeiros.html">Cruzeiros</a></li>
+          <li><a href="circuitos.html">Circuitos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="aluguer.html">Aluguer de viaturas</a></li>
+          <li><a href="empresas.html">Empresas</a></li>
+          <li><a href="contactos.html#medida">Viagens à medida</a></li>
+          <li><a href="sobre.html">Sobre nós</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contactos</h4>
+        <ul>
+          <li><a href="mailto:ola@viagensintensas.pt">ola@viagensintensas.pt</a></li>
+          <li><a href="tel:+351210000000">+351 210 000 000</a></li>
+          <li><span>Lisboa · 09h–19h</span></li>
+          <li><span>Apoio 24/7 em viagem</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 VIAGENS INTENSAS · TODOS OS DIREITOS RESERVADOS</span>
+      <span>RNAVT EM CURSO · NIPC 000 000 000</span>
+    </div>
+  </footer>
+
+  <script>
+    function contactSubmit(form) {
+      const fd = new FormData(form);
+      document.getElementById('successName').textContent = fd.get('nome');
+      document.getElementById('successEmail').textContent = fd.get('email');
+      form.style.display = 'none';
+      document.getElementById('formSuccess').hidden = false;
+      document.getElementById('formSuccess').scrollIntoView({ behavior: 'smooth' });
+    }
+    document.getElementById('menuToggle').addEventListener('click', () => {
+      document.getElementById('menuToggle').classList.toggle('open');
+      document.getElementById('nav').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
